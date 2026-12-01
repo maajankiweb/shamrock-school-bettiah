@@ -1,0 +1,287 @@
+    <!doctype html>
+    <html lang="en">
+    
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <!-- Fav Icon -->
+    <link rel="shortcut icon" href="favicon.ico">
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- Font Awesome CSS -->
+    <link href="css/font-awesome.css" rel="stylesheet">
+    <!-- Settings CSS -->
+    <link rel="stylesheet" href="rs-plugin/css/settings.css">
+    <!-- Jquery Fancybox CSS -->
+    <link rel="stylesheet" type="text/css" href="css/jquery.fancybox.min.css" media="screen"/>
+    <!-- Owl Carousel CSS -->
+    <link href="css/owl.carousel.css" rel="stylesheet">
+    <!-- Style CSS -->
+    <link href="css/style.css" rel="stylesheet" id="colors">
+    <!-- Open Sans Family -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800" rel="stylesheet">
+    <!-- Roboto Family -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900" rel="stylesheet">
+    <title>Shamrock School Bettiah | Best Primary School in Bettiah</title>
+    <meta name="description" content="Shamrock School Bettiah offers exceptional primary education with modern facilities, expert teachers, and holistic learning for young minds in Bettiah.">
+    <meta name="robots" content="index, follow">
+</head>
+    <body>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-192069908-1">
+</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'UA-192069908-1');
+</script>
+    <!--Header Start-->
+    <div class="header-wrap">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="logo"><a href="index.php"><img src="images/logo3.png" alt=""></a></div>
+          </div>
+          <div class="col-lg-8"> 
+            
+            <!--Navegation Start-->
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+              <div class="container"> <a class="navbar-brand" href="#">Menu</a>
+                <div class="navbar-dark">
+                  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarColor01">
+                  <ul class="navbar-nav mr-auto">
+                    <li class="nav-item"> <a class="nav-link" href="index.php">Home <span class="sr-only">(current)</span></a></li>
+					
+					
+                    <li class="nav-item"> <a class="nav-link" href="#">About</a> <i class="fa fa-caret-down" aria-hidden="true"></i>
+                      <ul class="submenu">
+                        <li><a href="about-us.php">About Us</a></li>
+						<li><a href="a-word-for-us.php">A Word For You</a></li>
+						<li><a href="mission-vision.php">Mission & Vision</a></li>
+						<li><a href="objectives.php">Objectives</a></li>
+						<li><a href="principal-desk.php">Principal Desk</a></li>
+						<li><a href="director-desk.php">Director Desk</a></li>
+                      </ul>
+                    </li>
+                    
+                    <li class="nav-item"> <a class="nav-link" href="#.">Academic</a> <i class="fa fa-caret-down" aria-hidden="true"></i>
+                      <ul class="submenu">
+                        <li><a href="curriculum.php">Curriculum </a></li>
+						<li><a href="function.php">Function at Shemrock</a></li>
+						<li><a href="activities.php">Activities</a></li>
+						<li><a href="facilities.php">Facilities</a></li>
+						<li><a href="teachers.php">Our Teachers</a></li>
+						<li><a href="teach-techniques.php">Teaching Techniques</a></li>
+						<!--<li><a href="helping-young-minds.php">Helping Young Minds</a></li>-->
+						<li><a href="synergy.php">Synergy</a></li>
+						<li><a href="books.php">Our Books</a></li>
+                      </ul>
+                    </li>
+                    <li class="nav-item"> <a class="nav-link" href="#">Admission</a> <i class="fa fa-caret-down" aria-hidden="true"></i>
+                      <ul class="submenu">
+                        <li><a href="admission-procedure.php">Admission Procedure</a></li>
+                        <li><a href="404-page.php">Documents Required</a></li>
+                        <li><a href="404-page.php">School Uniform</a></li>
+                        <li><a href="404-page.php">Payment of Fee</a></li>
+						<!--<li><a href="documents-required.php">Documents Required</a></li>
+						<li><a href="school-uniform.php">School Uniform</a></li>
+						<li><a href="payment-of-fee.php">Payment of Fee</a></li>-->
+                      </ul>
+                    </li>
+                    <!--<li class="nav-item"> <a class="nav-link" href="#">Facilities</a> <i class="fa fa-caret-down" aria-hidden="true"></i>
+                      <ul class="submenu">
+                        <li><a href="security.php">Security</a></li>
+						<li><a href="computer-lab.php">Computer Lab</a></li>
+						<li><a href="play-ground.php">Play Ground</a></li>
+						<li><a href="library.php">Library</a></li>
+						<li><a href="smart-class.php">Smart Class</a></li>
+						<li><a href="transport.php">Transport</a></li>
+
+                      </ul>
+                    </li>-->
+					<li class="nav-item"> <a class="nav-link" href="#">Events</a> <i class="fa fa-caret-down" aria-hidden="true"></i>
+                      <ul class="submenu"> 
+						<li><a href="awards.php">Awards</a></li>
+						<li><a href="celebration.php">Celebration at Shemrock</a></li>
+						<li><a href="gallery.php">Photo Gallery</a></li>
+						<li><a href="404-page.php">Video Gallery</a></li>
+						<!--<li><a href="school-diary.php">Video Gallery</a></li>-->
+                      </ul>
+                    </li>
+                    <li class="nav-item"> <a class="nav-link" href="contact-us.php">Contact</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="task.php">Homework</a> </li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+            
+            <!--Navegation End--> 
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Header End-->
+<!-- =============================
+     Revolution Slider Start
+============================== -->
+<div class="tp-banner-container sliderWraper">
+    <div class="tp-banner">
+        <ul>
+                                                <li data-transition="fade"
+                        data-slotamount="5"
+                        data-masterspeed="700">
+
+                        <img src="pannel/banner/Shemrockbettiah.jpg"
+                             style="height:250px !important;"
+                             alt="Slide Image"
+                             data-bgfit="cover"
+                             data-bgposition="center center"
+                             data-bgrepeat="no-repeat">
+                    </li>
+                                    </ul>
+    </div>
+</div>
+<!-- =============================
+     Revolution Slider End
+============================== -->
+
+
+<!-- =============================
+     About Section (Static)
+============================== -->
+<div class="about-wrap">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-lg-6">
+                <div class="title">
+                    <h1>Welcome To <span>Shamrock</span></h1>
+                </div>
+
+                <p><strong>Thank you for your interest in Shamrock!</strong></p>
+
+                <p class="text-justify">
+                    We have always been an organization dedicated to "Academic Research & Development".
+                    The Shamrock preschool system has earned a strong reputation for building
+                    foundations for nearly 1,50,000 children.
+                    Welcome to "Our Caring & Happy Little World!"
+                </p>
+
+                <div class="readmore">
+                    <a href="about-us.php">
+                        Read More <i class="fa fa-arrow-circle-o-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="aboutImg">
+                    <img src="images/about-sec-img.png" alt="About Shamrock">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <!--Footer Start-->
+    <footer class="footer bg-style">
+      <div class="container">
+        <div class="footer-upper">
+          <div class="row">
+            <div class="col-lg-3 col-md-6">
+              <div class="footer-widget about-widget"> <a href="index.php"> <img src="images/logo.png" alt="Awesome Image"> </a>
+                <p></p>
+                <ul class="social">
+                  <li><a href="https://www.facebook.com/shemrockschoolbettiah" target="_blank"><i class="fa fa-facebook"></i></a> </li>
+                  <li><a href="#" target="_blank"><i class="fa fa-twitter"></i></a> </li>
+                  <li><a href="https://www.youtube.com/channel/UCwgtZyyzb6ekywsTyjcKDpw" target="_blank"><i class="fa fa-youtube"></i></a> </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <div class="footer-widget contact">
+                <h3 class="title">Get in Touch</h3>
+                <div class="widget-content">
+                  <p></p>
+                  <ul class="contact-info">
+                    <li><span class="icon fa fa-home"></span>Hanumant Nager , Ward No.4, Near Uttarwari Pokhra , Bettiah, Dist.- West champaran, Bihar - 845438 
+                      </li>
+                    <li><span class="icon fa fa-phone"></span>+91-7091507876 , +91-9304190768</li>
+                    <li><span class="icon fa fa-envelope"></span>info@shemrockschoolbettiah.in</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-2 col-md-6">
+              <div class="footer-widget quick-links">
+                <h3 class="title">Useful Link</h3>
+                <ul>
+                  <li><a href="about-us.php">About us</a> </li>
+                  <li><a href="teachers.php">Teacher</a> </li>
+                  <li><a href="contact-us.php">Contact us</a> </li>
+                  <li><a href="gallery.php">Gallery </a> </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <div class="footer-widget opening-hour">
+                <h3 class="title">Oppening Hours</h3>
+                <ul class="day-time">
+                  <li>Mon-Wed<span>08:00-02:00 </span> </li>
+                  <li>Thr-Fri<span> 08:00-02:00</span> </li>
+                  <li>Sunday<span>Closed</span> </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!--Footer End--> 
+    
+    <!--Copyright Start-->
+    <div class="footer-bottom text-center">
+      <div class="container">
+		<div class="row">
+			<div class="col-md-6">
+				<div class="copyright-text">Copyright © Shemrock 2019. All Rights Reserved</div>
+			</div>
+			<div class="col-md-6">
+				<div class="copyright-text">Design & Develop By : <a href="https://decentdesign.in/" target="_blank">Decent design</a></div>
+			</div>			
+		</div>
+      </div>
+    </div>
+    <!--Copyright Start--> 
+    
+    <!-- Optional JavaScript --> 
+    <!-- jQuery first, then Popper.js, then Bootstrap JS --> 
+    <script src="js/jquery-3.2.1.slim.min.js"></script> 
+    <!-- Popper min --> 
+    <script src="js/popper.min.js"></script> 
+    <!-- Bootstrap min file --> 
+    <script src="js/bootstrap.min.js"></script> 
+    <!-- Revolution Slider file --> 
+    <script src="rs-plugin/js/jquery.themepunch.tools.min.js"></script> 
+    <script src="rs-plugin/js/jquery.themepunch.revolution.min.js"></script> 
+    <!-- Isotope --> 
+    <script src="js/isotope.js"></script> 
+    <!-- Owl Carousel --> 
+    <script src="js/owl.carousel.js"></script> 
+    <!-- Jquery Fancybox --> 
+    <script src="js/jquery.fancybox.min.js"></script> 
+    <!-- Counter --> 
+    <script src="js/counter.js"></script> 
+    <!-- general script file --> 
+    <script src="js/script.js"></script>
+    </body>
+    
+</html>

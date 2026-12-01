@@ -1,0 +1,63 @@
+/* Hallmark · v2.0.0 · genre: editorial · theme: custom-institutional · hero: Stage (/) Banner (inner) · nav: edge-aligned · footer: statement-mast · built: shamrock-school-bettiah · redesign: full */
+/* Hallmark · pre-emit critique: P5 H5 E5 S4 R5 V5 · weakest: S, previous layout used generic SaaS icon-cards and pill eyebrows; redesigned with editorial serif display, hairline rows, asymmetric splits, and pure paper/navy/gold tokens */
+
+:root {
+  /* Institutional Palette (OKLCH-tuned Navy, White Paper, Warm Gold) */
+  --color-paper: #fcfcfd;
+  --color-paper-2: #f3f6fa;
+  --color-paper-warm: #fdf8eb;
+  --color-surface: #fefeff;
+
+  --color-navy: #0c2d57;
+  --color-navy-deep: #081e3c;
+  --color-blue: #194d8c;
+  --color-blue-soft: #eaf1fa;
+
+  --color-gold: #e59a0d;
+  --color-gold-hover: #d18806;
+  --color-gold-soft: #fef5df;
+
+  --color-ink: #111827;
+  --color-ink-muted: #4b5565;
+  --color-ink-subtle: #5a687a;
+  --color-ink-inverse: #f7f9fc;
+
+  --color-border: #dce3ed;
+  --color-border-strong: #c2cede;
+  --color-success: #0f766e;
+  --color-success-soft: #ecfdf5;
+  --color-danger: #b91c1c;
+
+  /* Typography */
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-body: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+
+  /* Type Scale */
+  --text-display: clamp(2.35rem, 4.4vw, 4.15rem);
+  --text-display-s: clamp(2rem, 3.2vw, 3.25rem);
+  --text-section: clamp(1.85rem, 2.8vw, 2.75rem);
+  --text-title: clamp(1.2rem, 1.5vw, 1.45rem);
+  --text-lead: clamp(1.05rem, 1.3vw, 1.25rem);
+  --text-md: 1rem;
+  --text-sm: 0.875rem;
+
+  /* Spacing & Layout */
+  --container-max: 1360px;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+
+  /* Radii & Shadows */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 9999px;
+
+  --shadow-subtle: 0 1px 2px rgba(12, 45, 87, 0.05);
+  --shadow-card: 0 8px 24px -8px rgba(12, 45, 87, 0.08);
+  --shadow-elevated: 0 20px 40px -16px rgba(12, 45, 87, 0.14);
+}

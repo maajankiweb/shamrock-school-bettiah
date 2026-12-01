@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Director Portrait Placeholder">
+  <rect width="240" height="240" fill="#FDF8EB"/>
+  <circle cx="120" cy="92" r="38" fill="#E59A0D" opacity="0.24"/>
+  <circle cx="120" cy="88" r="28" fill="#0C2D57" opacity="0.78"/>
+  <path d="M62 204c0-32 26-54 58-54s58 22 58 54" fill="#0C2D57" opacity="0.78"/>
+  <rect x="64" y="210" width="112" height="16" rx="8" fill="#194D8C" opacity="0.85"/>
+</svg>
