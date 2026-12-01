@@ -70,10 +70,6 @@ export function HeroSection() {
                   className="object-cover"
                 />
               </div>
-              <figcaption className="border-t border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-3 text-xs sm:text-sm text-[var(--color-ink-muted)]">
-                Shamrock School Bettiah, Hanumant Nagar, Ward No. 4, West
-                Champaran, Bihar
-              </figcaption>
             </figure>
           </div>
         </div>
