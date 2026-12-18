@@ -15,7 +15,7 @@ export const schoolInfo = {
     full: "Hanumant Nagar, Ward No. 4, Near Uttarwari Pokhra, Chhawani, Bettiah, Dist. West Champaran, Bihar - 845438",
   },
   contact: {
-    phones: ["+91-7091507876", "+91-9304190768"],
+    phones: ["+91-7091507876",],
     primaryPhone: "+91-7091507876",
     whatsappNumber: "917091507876",
     email: "info@shemrockschoolbettiah.in",
