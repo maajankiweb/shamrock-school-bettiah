@@ -9,9 +9,13 @@ interface CourseCardProps {
 
 export function CourseCard({ program, showCta = true }: CourseCardProps) {
   return (
-    <article className="flex h-full flex-col justify-between rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-surface)] p-7 sm:p-8 shadow-[var(--shadow-subtle)] transition-shadow duration-200 hover:shadow-[var(--shadow-card)]">
+    <article className="group relative flex h-full flex-col justify-between overflow-hidden rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-surface)] p-7 shadow-[var(--shadow-subtle)] transition duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-elevated)] sm:p-8">
+      <span
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 h-1.5 bg-[linear-gradient(90deg,var(--color-gold),var(--color-green),var(--color-blue))]"
+      />
       <div>
-        <p className="text-xs font-semibold text-[var(--color-blue)]">
+        <p className="inline-flex rounded-full bg-[var(--color-green-soft)] px-3 py-1 text-xs font-bold tracking-wide text-[var(--color-green)] uppercase">
           {program.level}
         </p>
 

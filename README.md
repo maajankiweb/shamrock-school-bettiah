@@ -7,7 +7,7 @@ The official website for **Shamrock School Bettiah** — *"Our Caring & Happy Li
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-38BDF8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Last commit](https://img.shields.io/github/last-commit/maajankiweb/shamrock-school-bettiah)](https://github.com/maajankiweb/shamrock-school-bettiah/commits/main)
 
-🌐 **Live:** [www.shamrockschoolbettiah.com](https://www.shamrockschoolbettiah.com)
+🌐 **Website:** [www.shamrockschoolbettiah.com](https://www.shamrockschoolbettiah.com) (new site not yet live)
 
 > This is a **client website** built for the school — not a reusable template or open-source product. The code is documented here for maintenance; the school's name, content, photographs and branding belong to the school (see Disclaimer).
 

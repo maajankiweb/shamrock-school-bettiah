@@ -10,8 +10,16 @@ export function AdmissionCTA() {
   );
 
   return (
-    <section className="py-16 sm:py-24 bg-[var(--color-navy)] text-[var(--color-ink-inverse)]">
-      <div className="site-container">
+    <section className="relative overflow-hidden bg-[linear-gradient(120deg,var(--color-navy-deep)_0%,var(--color-navy)_55%,var(--color-green)_130%)] py-16 text-[var(--color-ink-inverse)] sm:py-24">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -top-20 right-10 h-64 w-64 rounded-full bg-[var(--color-gold)] opacity-15 blur-3xl"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-24 left-1/4 h-64 w-64 rounded-full bg-[var(--color-green)] opacity-25 blur-3xl"
+      />
+      <div className="site-container relative">
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] gap-8 items-center">
           <div className="min-w-0">
             <p className="text-sm font-semibold text-[var(--color-gold)]">

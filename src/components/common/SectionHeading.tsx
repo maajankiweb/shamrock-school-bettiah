@@ -23,10 +23,21 @@ export function SectionHeading({
         className
       )}
     >
+      <div
+        aria-hidden="true"
+        className={cn(
+          "mb-4 flex items-center gap-1.5",
+          align === "center" ? "justify-center" : ""
+        )}
+      >
+        <span className="h-1.5 w-10 rounded-full bg-[var(--color-gold)]" />
+        <span className="h-1.5 w-4 rounded-full bg-[var(--color-green)]" />
+        <span className="h-1.5 w-2 rounded-full bg-[var(--color-coral)]" />
+      </div>
       <h2
         className={cn(
           "font-heading text-[length:var(--text-section)] font-semibold tracking-tight leading-[1.15]",
-          light ? "text-[var(--color-ink-inverse)]" : "text-[var(--color-ink)]"
+          light ? "text-[var(--color-ink-inverse)]" : "text-[var(--color-navy)]"
         )}
       >
         {title}

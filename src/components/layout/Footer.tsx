@@ -33,6 +33,14 @@ export function Footer() {
               Facebook
             </a>
             <a
+              href={schoolInfo.social.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center rounded-full border border-white/25 px-5 py-3 text-sm font-semibold text-[var(--color-ink-inverse)] hover:bg-white/10 transition-colors"
+            >
+              Instagram
+            </a>
+            <a
               href={schoolInfo.social.youtube}
               target="_blank"
               rel="noopener noreferrer"

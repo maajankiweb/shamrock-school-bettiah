@@ -60,6 +60,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "qfxVNdFRGehHTHH1gLR-QCmqW4Ak8gQAA1BjDRSOVG0",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -72,6 +75,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     url: schoolInfo.websiteUrl,
     email: schoolInfo.contact.email,
     telephone: schoolInfo.contact.phones[0],
+    foundingDate: "2016",
+    openingHours: "Mo-Sa 08:00-14:00",
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 26.809758,
+      longitude: 84.502068,
+    },
+    sameAs: [
+      schoolInfo.social.facebook,
+      schoolInfo.social.instagram,
+      schoolInfo.social.youtube,
+    ],
     address: {
       "@type": "PostalAddress",
       streetAddress: `${schoolInfo.address.line1}, ${schoolInfo.address.line2}`,
